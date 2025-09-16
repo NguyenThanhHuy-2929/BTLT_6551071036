@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Form Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 600px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            text-align: left;
+        }
+
+        .top-right {
+            text-align: right;
+            color: brown;
+            font-size: 20px;
+        }
+
+        table {
+            margin-top: 20px;
+        }
+
+        td {
+            padding: 8px;
+            vertical-align: top;
+        }
+
+        textarea {
+            width: 300px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="top-right">Ex - 10</div>
+        <h2>HTML Form Test</h2>
+
+        <form>
+            <table>
+                <tr>
+                    <td>Name</td>
+                    <td><input type="text" name="name"></td>
+                </tr>
+                <tr>
+                    <td>Address</td>
+                    <td><input type="text" name="address"></td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td><input type="email" name="email"></td>
+                </tr>
+                <tr>
+                    <td>Gender</td>
+                    <td>
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+                    </td>
+                </tr>
+                <tr>
+                    <td>Hobbies</td>
+                    <td>
+                        <input type="checkbox" name="hobby1" value="sports"> Sports
+                        <input type="checkbox" name="hobby2" value="movies"> Movies
+                        <input type="checkbox" name="hobby3" value="travelling"> Travelling
+                    </td>
+                </tr>
+                <tr>
+                    <td>Country</td>
+                    <td>
+                        <select name="country">
+                            <option value="nepal" selected>Nepal</option>
+                            <option value="vietnamese">Việt Nam</option>
+                            <option value="usa">USA</option>
+                            <option value="uk">UK</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Message</td>
+                    <td><textarea name="message"></textarea></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+</body>
+</html>

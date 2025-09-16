@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <title>Định dạng văn bản</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2 {
+            color: darkgreen;
+            text-align: center;
+        }
+        .content {
+            margin-top: 20px;
+            font-size: 16px;
+        }
+        .chemistry {
+            margin-bottom: 10px;
+        }
+        .chemistry sub {
+            color: red;
+        }
+        .math {
+            margin-bottom: 10px;
+        }
+        .math sup {
+            color: red;
+        }
+        .computer {
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+        pre {
+            background-color: #d3d3d3;
+            padding: 10px;
+            font-family: monospace;
+            font-size: 14px;
+            white-space: pre-wrap;
+            color: blue;
+        }
+        .chemistry b, .math b, .computer b {
+            text-decoration: underline;
+            color: black;
+        }
+        .red{
+            color: red;
+        }
+        a{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Định dạng văn bản</h2>
+
+    <div class="content">
+        <div class="chemistry">
+            <b>Hóa học:</b> Nước: <span class="red">H<sub>2</sub>O</span>; Axit Sunfuric: <span class="red">H<sub>2</sub>SO<sub>4</sub></span>
+        </div>
+        <div class="math">
+            <b>Toán học:</b> <i>Phương trình bậc 2:</i> <span class="red">ax<sup>2</sup> + bx + c = 0</span>
+        </div>
+        <div class="computer">
+            <b>Tin học:</b> <i>Vòng lặp For</i>
+        </div>
+        <pre><a>
+For i = 0 To 10
+
+    Tong = Tong + 1
+
+Next
+        </pre></a>
+    </div>
+
+</body>
+</html>

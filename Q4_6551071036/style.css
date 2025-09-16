@@ -1,0 +1,38 @@
+.header {
+  display: flex;
+}
+img {
+  width: 170px;
+  height: 300px;
+}
+body {
+  width: 60%;
+  margin: auto;
+}
+.voi {
+  background-color: yellow;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+a {
+  color: black;
+}
+a:active {
+  color: green;
+}
+h1 {
+  color: maroon;
+  margin-left: 30%;
+}
+table {
+  border: 2px solid blue;
+}
+td {
+  border: 2px solid blue;
+}
+.bottom {
+  margin-left: 20%;
+}
+.contact {
+  margin-left: 30%;
+}
